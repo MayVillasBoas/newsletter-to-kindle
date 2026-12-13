@@ -1,0 +1,10 @@
+beautifulsoup4==4.15.0
+lxml==6.2.1
+lxml_html_clean==0.4.7
+pillow==13.0.0
+requests==2.34.2
+langdetect==1.0.9
+readability-lxml>=0.8.1
+trafilatura==2.4.0
+# Only for --preview
+weasyprint==70.0

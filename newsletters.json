@@ -1,0 +1,12 @@
+{
+  "_help": "One entry per newsletter. 'match' is compared with --newsletter, ignoring case. 'name' and 'author' go on the cover. 'title_prefix' is a regex removed from the start of the title, because the cover already shows the name.",
+  "newsletters": [
+    {"match": ["the marginalian", "marginalian"], "name": "The Marginalian", "author": "Maria Popova", "title_prefix": "the marginalian\\s*[:–—-]\\s*"},
+    {"match": ["5-bullet friday", "tim ferriss", "tim ferriss 5-bullet friday"], "name": "5-Bullet Friday", "author": "Tim Ferriss", "title_prefix": "5-bullet friday\\s*[:–—-]\\s*"},
+    {"match": ["letters from love", "elizabeth gilbert"], "name": "Letters from Love", "author": "Elizabeth Gilbert", "title_prefix": "letters from love\\s*[:–—-]\\s*"},
+    {"match": ["3-2-1", "james clear", "james clear 3-2-1"], "name": "3-2-1", "author": "James Clear", "title_prefix": "3-2-1\\s*[:–—-]\\s*"},
+    {"match": ["brain food", "farnam street", "shane parrish"], "name": "Brain Food", "author": "Shane Parrish", "title_prefix": "brain food\\s*[:–—-]\\s*"},
+    {"match": ["the pyramid and the pool", "martha beck"], "name": "The Pyramid and the Pool", "author": "Martha Beck", "title_prefix": "the pyramid and the pool\\s*[:–—-]\\s*"},
+    {"match": ["ai digest"], "name": "AI Digest", "author": "", "title_prefix": "ai digest\\s*[:–—-]\\s*"}
+  ]
+}

@@ -1,0 +1,7 @@
+__pycache__/
+.venv/
+*.bak*
+config.local.json
+out/
+preview/
+*.epub
